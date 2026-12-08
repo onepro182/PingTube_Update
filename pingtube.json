@@ -1,19 +1,26 @@
 {
   "package": {
     "downloadUrlList": [
-      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt6/PingTube_beta_32.93-pt6_armeabi-v7a.apk"
+      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt7/PingTube_beta_32.93-pt7_armeabi-v7a.apk"
     ],
     "downloadUrlList_arm64-v8a": [
-      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt6/PingTube_beta_32.93-pt6_arm64-v8a.apk"
+      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt7/PingTube_beta_32.93-pt7_arm64-v8a.apk"
     ],
     "downloadUrlList_x86": [
-      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt6/PingTube_beta_32.93-pt6_x86.apk"
+      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt7/PingTube_beta_32.93-pt7_x86.apk"
     ]
   },
   "32.93-pt6": {
     "versionCode": 2488,
     "changelog": [
       "appel sous-titres automatiques désactivé pour accélérer la lecture"
+    ]
+  },
+  "32.93-pt7": {
+    "versionCode": 2489,
+    "changelog": [
+      "mise à jour plus rapide : le téléchargement ne démarre qu'au clic sur Installer, avec progression et reprise",
+      "préchauffage du jeton TV et du lecteur en arrière-plan pour accélérer la première vidéo"
     ]
   }
 }
