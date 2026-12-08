@@ -1,19 +1,19 @@
 {
   "package": {
     "downloadUrlList": [
-      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt5/PingTube_beta_32.93-pt5_armeabi-v7a.apk"
+      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt6/PingTube_beta_32.93-pt6_armeabi-v7a.apk"
     ],
     "downloadUrlList_arm64-v8a": [
-      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt5/PingTube_beta_32.93-pt5_arm64-v8a.apk"
+      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt6/PingTube_beta_32.93-pt6_arm64-v8a.apk"
     ],
     "downloadUrlList_x86": [
-      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt5/PingTube_beta_32.93-pt5_x86.apk"
+      "https://github.com/onepro182/PingTube_Update/releases/download/v32.93-pt6/PingTube_beta_32.93-pt6_x86.apk"
     ]
   },
-  "32.93-pt5": {
-    "versionCode": 2487,
+  "32.93-pt6": {
+    "versionCode": 2488,
     "changelog": [
-      "préchauffage du jeton en arrière-plan"
+      "appel sous-titres automatiques désactivé pour accélérer la lecture"
     ]
   }
 }
